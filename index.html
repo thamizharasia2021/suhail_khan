@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suhail Khan Coaching</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a confident, warm coach's site that sells by proof, not hype
+   IDEA a competition platform: bumper plates, loaded bar, chalk, the training log
+   PICTURE a full-width loaded barbell in IWF plate colours, chalk dust, the lift
+   COLOUR plate blue field, plate red + yellow accents, white / ink ground
+   TYPE Anton (plate stamping) + Archivo
+   LAYOUT title across the top of a blue band, barbell full-bleed beneath, stats ruled below; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d24);--ink:light-dark(#0a0d24,#eef1ff);--soft:light-dark(#4a4f6a,#aab1d6);--line:light-dark(#dfe2ee,#262b52);--panel:light-dark(#f3f5fb,#121638);--blue:#1d3cf0;--blueT:light-dark(#1d3cf0,#7d90ff);--red:#e3262f;--yel:#ffc21a;--grn:#17a356}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,52px)}h3{font-size:24px}
+p{margin:0 0 1em;max-width:68ch}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font:600 16px Archivo,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+.b-yel{background:var(--yel);color:#0a0d24}.b-ghost{border-color:currentColor;color:inherit;background:transparent}.b-blue{background:var(--blue);color:#fff}
+.lead{font-size:18px;color:var(--soft)}
+.sample{font-size:13px;color:var(--soft);margin-top:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:var(--blue);color:#fff;padding:10px max(5vw,16px);border-bottom:1px solid #ffffff22}
+.nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.logo{font:24px Anton,sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:26px;height:26px;border-radius:50%;background:radial-gradient(circle,#fff 0 18%,var(--red) 19% 100%);box-shadow:inset 0 0 0 3px #00000022}
+.links{display:flex;gap:4px 18px;flex-wrap:wrap;margin-left:auto;font-weight:500}
+.links a{text-decoration:none;padding:8px 0;opacity:.9}.links a:hover{opacity:1;text-decoration:underline;text-underline-offset:5px}
+@media(max-width:820px){.links{display:none}.nav .btn{margin-left:auto}}
+</style>
+<nav class="nav"><div class="wrap">
+  <a class="logo" href="#top"><i></i>Suhail Khan</a>
+  <div class="links"><a href="#about">About</a><a href="#results">Results</a><a href="#gallery">Gym</a><a href="#programs">Programmes</a><a href="#pricing">Pricing</a><a href="#tools">BMI check</a><a href="#faq">FAQ</a></div>
+  <a class="btn b-yel" href="#book">Book now</a>
+</div></nav>
+
+<style>
+.hero{background:var(--blue);color:#fff;padding-bottom:0;position:relative;overflow:hidden}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:end}
+.hero h1{font-size:clamp(44px,8vw,104px);line-height:.95}
+.hero .tag{font-size:19px;max-width:44ch;opacity:.92;margin-bottom:22px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.who{font-weight:600;font-size:17px;margin-bottom:14px;opacity:.85}
+.bar{display:block;width:100%;height:auto;aspect-ratio:1120/300;margin-top:12px}
+.lift{animation:lift 2.4s cubic-bezier(.3,.7,.2,1) .3s both}
+@keyframes lift{from{transform:translateY(70px)}to{transform:none}}
+.me{display:flex;align-items:center;gap:16px;margin-bottom:22px}
+.me b{display:block;font:24px Anton,sans-serif}
+.crown{display:inline-flex;align-items:center;gap:6px;margin-top:6px;background:var(--yel);color:#0a0d24;border-radius:999px;padding:3px 12px 3px 4px;font-weight:700;font-size:13px;white-space:nowrap}
+.crown svg{width:20px;height:20px}
+.crowns{display:flex;flex-wrap:wrap;gap:6px}.me small{opacity:.85;font-size:15px}
+.slot{position:relative;overflow:hidden;cursor:pointer;display:block}
+.slot input{position:absolute;width:1px;height:1px;opacity:0}
+.slot:focus-within{outline:3px solid var(--yel);outline-offset:3px}
+.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none}
+.slot.has img{display:block}.slot.has>svg,.slot.has .cap,.slot.has .ph-in,.slot.has .tile-ph{display:none}
+.slot.round{flex:none;width:104px;height:104px;border-radius:50%;border:4px solid var(--yel);background:#0f25c4}
+.ph-in{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:2px;color:#fff;text-align:center}
+.ph-in svg{width:34px;height:34px;opacity:.85}.ph-in em{font-style:normal;font-size:13px;font-weight:600;line-height:1.2}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #ffffff33;background:#0f25c4}
+.stats div{padding:18px max(2vw,12px);border-right:1px solid #ffffff22}
+.stats b{display:block;font:clamp(30px,4vw,44px)/1 Anton,sans-serif;color:var(--yel)}
+.stats span{font-size:14px;opacity:.85}
+@media(max-width:760px){.hero .top{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<header class="band hero" id="top"><div class="wrap">
+  <div class="top">
+    <div>
+      <div class="who">Fitness trainer · Strength &amp; conditioning coach · Nemom, Thiruvananthapuram</div>
+      <h1>Transform your body. Elevate your life.</h1>
+    </div>
+    <div>
+      <div class="me">
+        <label class="slot round" data-key="profile" data-src="images/profile.jpg"><input type="file" accept="image/*" aria-label="Add profile photo"><img alt="Suhail Khan, personal trainer"><span class="ph-in"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#i-user"/></svg><em>Add photo</em></span></label>
+        <div><b>Suhail Khan</b><small>Freelance Personal Trainer · Men's Physique Athlete</small><div class="crowns"><span class="crown"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#0a0d24"/><path d="M6 16h12l1-7-4 3-3-5-3 5-4-3z" fill="#ffc21a"/></svg>Mr Kerala 2026</span><span class="crown"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#0a0d24"/><path d="M6 16h12l1-7-4 3-3-5-3 5-4-3z" fill="#ffc21a"/></svg>Mr Trivandrum 2026</span></div></div>
+      </div>
+      <p class="tag">1-on-1 personal training for fat loss and muscle gain, with a custom workout and diet plan built for you. Pre-booking is open: only 3 slots available.</p>
+      <div class="cta"><a class="btn b-yel" href="#book">Book your slot</a><a class="btn b-ghost" href="#results">See client results</a></div>
+    </div>
+  </div>
+  <svg class="bar" viewBox="40 50 1120 300" preserveAspectRatio="xMidYMax meet" role="img" aria-label="A loaded competition barbell with red, blue, yellow and green bumper plates">
+    <defs>
+      <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f6ff"/><stop offset=".5" stop-color="#9aa3c7"/><stop offset="1" stop-color="#5a628a"/></linearGradient>
+      <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+      <g id="chalk"></g>
+    </defs>
+    <rect x="0" y="330" width="1200" height="50" fill="#0f25c4"/>
+    <rect x="0" y="330" width="1200" height="3" fill="#ffffff22"/>
+    <ellipse cx="600" cy="338" rx="520" ry="14" fill="#000" opacity=".28"/>
+    <g id="dust"></g>
+    <g class="lift" id="loaded"></g>
+  </svg>
+</div>
+<div class="stats">
+  <div><b>1-on-1</b><span>personal training</span></div>
+  <div><b>3 slots</b><span>open for pre-booking</span></div>
+  <div><b style="font-size:clamp(24px,3.2vw,40px)">Mr Kerala</b><span>2026 title winner</span></div>
+  <div><b style="font-size:clamp(24px,3.2vw,40px)">Mr Trivandrum</b><span>2026 title winner</span></div>
+</div>
+</header>
+<p class="sample band" style="padding-block:10px 0">Sample content: the client results, reviews, prices and FAQ policies on this page are placeholders to replace with real, consented details.</p>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,5vw,64px);align-items:start}
+.portrait{aspect-ratio:4/5;border-radius:20px;background:linear-gradient(160deg,var(--blue),#0a1a8a);position:relative;overflow:hidden;color:#fff;display:flex;align-items:flex-end;padding:22px}
+.portrait svg{position:absolute;inset:0;width:100%;height:100%}
+.portrait img{object-position:50% 12%}
+.portrait span{position:relative;font-size:14px;background:#0a0d24cc;padding:6px 12px;border-radius:999px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0}
+.facts div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.facts b{display:block;font-size:13px;color:var(--soft);font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0;padding:0;list-style:none}
+.chips li{border:1.5px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:500;font-size:15px}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:10px;margin-top:18px}
+.cert{display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:14px;border:1px solid var(--line)}
+.cert i{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font:15px Anton,sans-serif;color:#fff}
+.cert small{display:block;color:var(--soft);font-size:13px}
+@media(max-width:760px){.about .wrap{grid-template-columns:1fr}.portrait{aspect-ratio:16/11}}
+</style>
+<section class="band about" id="about"><div class="wrap">
+  <label class="portrait slot" data-key="about" data-src="images/coach-training.jpg"><input type="file" accept="image/*" aria-label="Add a photo of you coaching"><img alt="Suhail coaching a client on the gym floor">
+    <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+      <circle cx="200" cy="150" r="62" fill="#ffc21a"/>
+      <path d="M70 500 C80 330 140 260 200 258 C260 260 320 330 330 500Z" fill="#e3262f"/>
+      <path d="M200 258 C170 260 150 300 150 340 L250 340 C250 300 230 260 200 258Z" fill="#00000022"/>
+      <rect x="30" y="300" width="56" height="16" rx="8" fill="#eef1ff"/><rect x="18" y="282" width="18" height="52" rx="6" fill="#0a0d24"/>
+      <rect x="314" y="300" width="56" height="16" rx="8" fill="#eef1ff"/><rect x="364" y="282" width="18" height="52" rx="6" fill="#0a0d24"/>
+    </svg>
+    <span class="cap">Click to add a photo of you coaching a client</span>
+  </label>
+  <div>
+    <h2>Consistency is the key. We make it a lifestyle.</h2>
+    <p class="lead" style="margin-top:16px">I'm Suhail, a freelance personal trainer and men's physique athlete from Nemom, Thiruvananthapuram, and the Mr Kerala 2026 and Mr Trivandrum 2026 title winner. I coach with the same structure that took me to the stage.</p>
+    <div class="facts">
+      <div><b>Smarter planning</b>Structured plans that deliver</div>
+      <div><b>Better choices</b>Guided choices for a better you</div>
+      <div><b>Lasting results</b>Real transformation, real confidence</div>
+      <div><b>Senior citizen special plan</b>Stay active, healthy and independent</div>
+    </div>
+    <div class="facts">
+      <div><b>Based in</b>Nemom, Thiruvananthapuram</div>
+      <div><b>Training modes</b>Gym, home &amp; online</div>
+      <div><b>Languages</b>Malayalam, English</div>
+      <div><b>Booking</b>Pre-booking open, 3 slots left</div>
+    </div>
+    <h3>Services</h3>
+    <ul class="chips"><li>Strength &amp; conditioning</li><li>Weight training</li><li>Flow</li><li>Transformation package</li><li>Weight loss / weight gain</li><li>Competition preparation</li><li>Home training</li><li>Online training</li><li>Workout &amp; diet plans</li><li>Senior citizen planning</li></ul>
+    <h3 style="margin-top:26px">Qualifications &amp; certifications</h3>
+    <div class="certs">
+      <div class="cert"><i style="background:var(--red)">R</i><div>REPS &amp; ACEM Certified<small>Fitness trainer</small></div></div>
+      <div class="cert"><i style="background:var(--blue)">S</i><div>Strength &amp; Conditioning Certified<small>S&amp;C coaching</small></div></div>
+      <div class="cert"><i style="background:var(--grn)">I</i><div>IBIS Fitness Academy<small>Thiruvananthapuram</small></div></div>
+      <div class="cert" style="border-color:var(--yel);border-width:2px"><i style="background:var(--yel);color:#0a0d24">K</i><div>Mr Kerala 2026<small>Title winner</small></div></div>
+      <div class="cert" style="border-color:var(--yel);border-width:2px"><i style="background:var(--yel);color:#0a0d24">T</i><div>Mr Trivandrum 2026<small>Title winner · Men's Physique</small></div></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.results{background:var(--panel);border-block:1px solid var(--line)}
+.rhead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.rhead p{margin:0}
+.runs{display:grid;gap:14px}
+.run{display:grid;grid-template-columns:minmax(10em,15em) minmax(0,1fr) auto;gap:18px;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:16px 20px}
+.run b{display:block;font-size:17px}.run small{color:var(--soft);font-size:14px}
+.track{position:relative;height:34px}
+.track .ax{position:absolute;left:0;right:0;top:16px;height:2px;background:var(--line)}
+.track .seg{position:absolute;top:13px;height:8px;border-radius:4px;background:linear-gradient(90deg,var(--yel),var(--red))}
+.track .dot{position:absolute;top:7px;width:20px;height:20px;border-radius:50%;margin-left:-10px;border:3px solid var(--bg)}
+.track .lb{position:absolute;top:-12px;font-size:13px;color:var(--soft);transform:translateX(-50%);white-space:nowrap}
+.delta{font:clamp(28px,3.4vw,40px)/1 Anton,sans-serif;color:var(--red);white-space:nowrap;text-align:right}
+.delta small{display:block;font:500 13px Archivo,sans-serif;color:var(--soft)}
+.quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.q{margin:0;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:20px}
+.q p{margin:8px 0 12px}.q .st{color:var(--yel);letter-spacing:2px;font-size:18px}
+.q footer{font-weight:600;font-size:15px}.q footer small{display:block;font-weight:400;color:var(--soft)}
+@media(max-width:860px){.quotes{grid-template-columns:1fr}}
+@media(max-width:640px){.run{grid-template-columns:minmax(0,1fr) auto}.run .track{grid-column:1/-1;grid-row:2}}
+</style>
+<section class="band results" id="results"><div class="wrap">
+  <div class="rhead"><h2>Real numbers, measured every week</h2><p class="lead">Body weight at the start and end of each client's programme.</p></div>
+  <div class="runs" id="runs"></div>
+  <div class="quotes">
+    <blockquote class="q"><div class="st">★★★★★</div><p>“I'd joined three gyms and quit all of them. Suhail planned workouts around my night shifts and I finally stayed consistent.”</p><footer>Anoop K.<small>Software engineer, 34</small></footer></blockquote>
+    <blockquote class="q"><div class="st">★★★★★</div><p>“My doctor was worried about my sugar levels. Six months on, my reports are better and I can lift my grandson without back pain.”</p><footer>Lakshmi R.<small>Retired teacher, 58</small></footer></blockquote>
+    <blockquote class="q"><div class="st">★★★★★</div><p>“He never made me give up rice. He just taught me portions. That's why it worked.”</p><footer>Faisal M.<small>Business owner, 41</small></footer></blockquote>
+  </div>
+  <p class="sample">Sample results and reviews. Replace with real clients who have given written consent; add before/after photos and a link to your Google reviews.</p>
+</div></section>
+
+<style>
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:190px;gap:12px;margin-top:28px}
+.gal .slot{border-radius:18px;color:#fff}
+.gal .a{grid-column:span 2;grid-row:span 2}.gal .d,.gal .e,.gal .f{grid-column:span 2}
+.tile-ph{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:2px;padding:18px}
+.tile-ph>svg{position:absolute;right:16px;top:16px;width:64px;height:64px;opacity:.3}
+.tile-ph .add{position:absolute;left:14px;top:14px;background:#0a0d24aa;border-radius:999px;padding:5px 12px;font-size:13px;font-weight:600}
+.tile-ph b{font:clamp(20px,2.2vw,26px)/1.1 Anton,sans-serif}.tile-ph small{font-size:14px;opacity:.88}
+.gh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}.gh p{margin:0}
+@media(max-width:700px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px}.gal .e,.gal .f{grid-column:span 1}}
+</style>
+<section class="band" id="gallery"><div class="wrap">
+  <div class="gh"><h2>Inside the gym</h2><p class="lead">Where most sessions happen, in Nemom, Thiruvananthapuram.</p></div>
+  <div class="gal" id="gal"></div>
+  <p class="sample">Click any tile to preview your own photo. To publish, put real photos in an images folder with the names shown in each tile.</p>
+</div></section>
+
+<style>
+.progs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
+.pg{border-radius:18px;padding:22px;color:#fff;display:flex;flex-direction:column;gap:8px;min-height:250px}
+.pg h3{font-size:26px}.pg p{margin:0;opacity:.92;font-size:15px}
+.pg ul{margin:auto 0 0;padding-left:18px;font-size:15px}
+.pg .for{font-size:13px;font-weight:600;opacity:.85}
+@media(max-width:980px){.progs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.progs{grid-template-columns:1fr}}
+</style>
+<section class="band" id="programs"><div class="wrap">
+  <h2>Pick how you want to train</h2>
+  <div class="progs">
+    <article class="pg" style="background:var(--red)"><span class="for">Fat loss &amp; muscle gain</span><h3>1-on-1 personal training</h3><p>Coached in person with strength &amp; conditioning and weight training, at the pace your body needs.</p><ul><li>Custom workout &amp; diet plan</li><li>Personalized attention</li></ul></article>
+    <article class="pg" style="background:var(--yel);color:#0a0d24"><span class="for">Start to finish</span><h3>Transformation package</h3><p>Training, nutrition guidance and ongoing support for a complete body transformation.</p><ul><li>Tailored workout &amp; diet</li><li>Progress tracking</li></ul></article>
+    <article class="pg" style="background:var(--blue)"><span class="for">From a champion</span><h3>Competition preparation</h3><p>Contest prep from a men's physique athlete who won Mr Kerala 2026 and Mr Trivandrum 2026.</p><ul><li>Training &amp; diet for show day</li><li>Ongoing support</li></ul></article>
+    <article class="pg" style="background:#0a0d24;border:1px solid var(--line)"><span class="for">Anywhere</span><h3>Home &amp; online training</h3><p>Training at your home in Nemom and nearby areas, or online with a custom plan.</p><ul><li>Senior citizen plans</li><li>Custom workout &amp; diet plan</li></ul></article>
+  </div>
+</div></section>
+
+<style>
+.pricing{background:var(--blue);color:#fff}
+.ph{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.seg-c{display:inline-flex;background:#0f25c4;border-radius:999px;padding:4px;gap:2px;flex-wrap:wrap}
+.seg-c button{min-height:44px;padding:0 16px;border:0;border-radius:999px;background:transparent;color:#fff;font:600 15px Archivo,sans-serif;cursor:pointer}
+.seg-c button[aria-pressed=true]{background:var(--yel);color:#0a0d24}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.plan{background:var(--bg);color:var(--ink);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.plan.hot{outline:4px solid var(--yel)}
+.plan .amt{font:clamp(36px,4vw,48px)/1 Anton,sans-serif;white-space:nowrap}
+.plan .amt small{font:500 15px Archivo,sans-serif;color:var(--soft)}
+.plan .was{font-size:14px;color:var(--grn);font-weight:600;min-height:1.4em}
+.plan ul{padding-left:18px;margin:4px 0 12px;flex:1}
+.plan .btn{align-self:stretch}
+@media(max-width:860px){.plans{grid-template-columns:1fr}}
+</style>
+<section class="band pricing" id="pricing"><div class="wrap">
+  <div class="ph"><div><h2>Simple pricing, no lock-in tricks</h2><p style="margin:10px 0 0;opacity:.9">Prices per month. Longer plans cost less.</p></div>
+    <div class="seg-c" role="group" aria-label="Billing period"><button data-m="1" aria-pressed="true">Monthly</button><button data-m="3" aria-pressed="false">3 months</button><button data-m="6" aria-pressed="false">6 months</button></div></div>
+  <div class="plans" id="plans"></div>
+  <p class="sample" style="color:#fff;opacity:.8" id="fee-note"></p>
+  <button type="button" class="btn b-ghost" id="feeBtn" style="display:none;min-height:44px;font-size:14px;margin-top:6px">Edit fees</button>
+  <div class="fee-ed" id="feeEd" hidden></div>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:28px;counter-reset:s}
+.step{padding:22px 20px 0 0;border-top:6px solid var(--line);position:relative}
+.step:nth-child(1){border-color:var(--red)}.step:nth-child(2){border-color:var(--blueT)}.step:nth-child(3){border-color:var(--yel)}.step:nth-child(4){border-color:var(--grn)}
+.step b{display:block;font:22px Anton,sans-serif;margin-bottom:6px}
+.step p{font-size:15px;color:var(--soft)}
+.nut{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);margin-top:clamp(40px,6vw,72px);align-items:center}
+.plate{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.plate div{border-radius:14px;padding:14px;background:var(--panel);border:1px solid var(--line);font-size:15px}
+.plate b{display:block;font-size:13px;color:var(--soft);font-weight:500}
+@media(max-width:820px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:20px}.nut{grid-template-columns:1fr}}
+</style>
+<section class="band" id="how"><div class="wrap">
+  <h2>How coaching works</h2>
+  <div class="steps">
+    <div class="step"><b>Get in touch</b><p>Message on WhatsApp or Instagram with your goals, schedule, injuries and food habits.</p></div>
+    <div class="step"><b>Assessment</b><p>Weight, waist, posture, mobility and strength tests to set your baseline.</p></div>
+    <div class="step"><b>Your plan</b><p>Workouts and a meal guide built around your routine and the food you already eat.</p></div>
+    <div class="step"><b>Weekly check-ins</b><p>Measurements, photos and adjustments every week so progress never stalls.</p></div>
+  </div>
+  <div class="nut">
+    <div><h2>Food you already eat, in the right amounts</h2><p class="lead" style="margin-top:14px">No imported superfoods. Every client gets a meal guide built on home cooking: vegetarian, non-veg or Kerala style. If you have a medical condition, I work alongside your doctor or dietitian and never replace them.</p></div>
+    <div class="plate" aria-label="Example day of eating">
+      <div><b>Breakfast</b>2 puttu pieces, kadala curry, boiled egg</div>
+      <div><b>Lunch</b>1 cup matta rice, fish curry, thoran, moru</div>
+      <div><b>Snack</b>Roasted chana, black coffee or tea</div>
+      <div><b>Dinner</b>2 chapati, chicken or paneer, salad</div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.tools{background:var(--panel);border-block:1px solid var(--line)}
+.tools .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.calc{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 24px;align-items:center}
+.field label{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
+.field input{width:100%;font:16px Archivo,sans-serif;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+.res{grid-row:span 2;text-align:center}
+.res b{display:block;font:clamp(56px,8vw,84px)/1 Anton,sans-serif}
+.res span{display:inline-block;margin-top:8px;padding:6px 14px;border-radius:999px;font-weight:600;font-size:15px}
+.scale{grid-column:1/-1;display:flex;height:12px;border-radius:6px;overflow:hidden;position:relative}
+.scale i{display:block;height:100%}
+.scale em{position:absolute;top:-6px;width:4px;height:24px;background:var(--ink);border-radius:2px;transition:left .3s}
+.legend{grid-column:1/-1;display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;font-size:13px;color:var(--soft)}
+@media(max-width:820px){.tools .wrap{grid-template-columns:1fr}}
+@media(max-width:480px){.calc{grid-template-columns:1fr}.res{grid-row:auto}}
+</style>
+<section class="band tools" id="tools"><div class="wrap">
+  <div><h2>Check your BMI in ten seconds</h2><p class="lead" style="margin-top:14px">This uses the Asian cut-offs recommended for Indians, which are lower than the global ones because health risk starts at a lower weight for us. BMI is only a starting point; at your assessment I also measure waist and strength.</p>
+    <a class="btn b-blue" href="#book">Get a full assessment</a></div>
+  <form class="calc" id="bmi" onsubmit="return false">
+    <div class="field"><label for="h">Height (cm)</label><input id="h" type="number" inputmode="decimal" min="120" max="220" value="168"></div>
+    <div class="res" aria-live="polite"><b id="bv">–</b><span id="bc">–</span></div>
+    <div class="field"><label for="w">Weight (kg)</label><input id="w" type="number" inputmode="decimal" min="30" max="250" value="78"></div>
+    <div class="scale"><i style="width:22%;background:#7d90ff"></i><i style="width:22%;background:var(--grn)"></i><i style="width:12%;background:var(--yel)"></i><i style="width:44%;background:var(--red)"></i><em id="mk"></em></div>
+    <div class="legend"><span>Under 18.5</span><span>Normal 18.5–22.9</span><span>Overweight 23–24.9</span><span>Obese 25+</span></div>
+  </form>
+</div></section>
+
+<style>
+.faq .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(20px,4vw,56px)}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;font-weight:600;font-size:18px;padding:18px 36px 18px 0;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:12px;font:28px Anton,sans-serif;color:var(--red)}
+details[open] summary::after{content:"–"}
+details p{color:var(--soft);margin:0 0 18px}
+@media(max-width:820px){.faq .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band faq" id="faq"><div class="wrap">
+  <h2>Questions people ask before starting</h2>
+  <div>
+    <details open><summary>I've never been to a gym. Is this for me?</summary><p>Yes. Week one is about learning movements with light weights, and we only add load once your form is solid.</p></details>
+    <details><summary>Do you have plans for senior citizens?</summary><p>Yes. There's a special senior citizen plan to help you stay active, healthy and independent.</p></details>
+    <details><summary>I have diabetes, BP or back pain. Is it safe?</summary><p>Usually, with your doctor's okay. I'll ask about your medicines and reports at the consult, adjust exercises accordingly, and work alongside your doctor, never replacing their advice.</p></details>
+    <details><summary>How soon will I see results?</summary><p>Most people feel stronger and sleep better within 3–4 weeks. Visible body changes usually take 8–12 weeks of consistent training and eating.</p></details>
+    <details><summary>What if I miss sessions?</summary><p>Give 12 hours' notice and we reschedule within the same week. Sessions missed without notice can't be carried forward.</p></details>
+    <details><summary>Can I pause or get a refund?</summary><p>You can pause once per plan for up to 2 weeks for travel or illness. Unused months on 3- and 6-month plans are refundable minus a 10% admin fee.</p></details>
+  </div>
+</div></section>
+
+<style>
+.book{background:#0a0d24;color:#eef1ff}
+.book .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px)}
+.book .lead{color:#aab1d6}
+.contact{display:grid;gap:12px;margin-top:22px;font-size:16px}
+.contact b{display:block;font-size:13px;color:#aab1d6;font-weight:500}
+form.bf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;background:#121638;border:1px solid #262b52;border-radius:20px;padding:24px}
+.bf label{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
+.bf input,.bf select,.bf textarea{width:100%;font:16px Archivo,sans-serif;padding:12px 14px;border-radius:12px;border:1.5px solid #2f3566;background:#0a0d24;color:#eef1ff}
+.bf .full{grid-column:1/-1}
+.bf .btn{width:100%}
+.done{grid-column:1/-1;display:none;background:#17a35622;border:1px solid var(--grn);border-radius:12px;padding:14px;font-size:15px}
+.done a{color:var(--yel);font-weight:600}
+.contact .ci{display:grid;grid-template-columns:46px minmax(0,1fr);gap:14px;align-items:center}
+.contact .ci>i{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;color:#fff}
+.contact .ci svg{width:24px;height:24px}
+.contact .ci a{text-decoration:none;overflow-wrap:anywhere}.contact .ci a:hover{text-decoration:underline}
+.social{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.social a{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 18px 0 8px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;color:#fff;transition:transform .15s}
+.social a:hover{transform:translateY(-2px)}
+.social svg{width:32px;height:32px;flex:none}
+.s-ig{background:linear-gradient(45deg,#f9a825,#e1306c 45%,#833ab4)}
+.s-fb{background:#1877f2}
+.s-wa{background:#1fa855}
+.fsoc{display:flex;gap:10px}
+.fsoc a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:#121638;border:1px solid #262b52;color:#eef1ff}
+.fsoc a:hover{background:var(--blue)}
+.fsoc svg{width:22px;height:22px}
+@media(max-width:820px){.book .wrap{grid-template-columns:1fr}}
+@media(max-width:480px){form.bf{grid-template-columns:1fr}}
+</style>
+<section class="band book" id="book"><div class="wrap">
+  <div>
+    <h2>Book your slot</h2>
+    <p class="lead" style="margin-top:14px">Pre-booking slots are open, and only 3 are available. Tell me your goal and I'll reply on WhatsApp, or DM me on Instagram.</p>
+    <div class="contact">
+      <div class="ci"><i style="background:#1fa855"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#i-wa"/></svg></i><div><b>WhatsApp / phone</b><a href="https://wa.me/918921464247">+91 89214 64247</a></div></div>
+      <div class="ci"><i style="background:var(--yel);color:#0c0a09"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#i-mail"/></svg></i><div><b>Email</b><a href="mailto:suhailtvm11@gmail.com">suhailtvm11@gmail.com</a></div></div>
+      <div class="ci"><i style="background:var(--ember)"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#i-pin"/></svg></i><div><b>Location</b>Nemom, Thiruvananthapuram</div></div>
+      <div class="ci"><i style="background:linear-gradient(45deg,#f9a825,#e1306c 45%,#833ab4)"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#i-ig"/></svg></i><div><b>Instagram</b><a href="https://www.instagram.com/suhail_khan_10">@suhail_khan_10</a></div></div>
+    </div>
+    <div class="social">
+      <a class="s-wa" href="https://wa.me/918921464247?text=Hi%20Suhail%2C%20I%27d%20like%20to%20book%20a%20training%20slot"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+      <a class="s-ig" href="https://www.instagram.com/suhail_khan_10"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#i-ig"/></svg>Instagram</a>
+    </div>
+  </div>
+  <form class="bf" id="bf" novalidate>
+    <div><label for="nm">Name</label><input id="nm" required autocomplete="name"></div>
+    <div><label for="ph">WhatsApp number</label><input id="ph" type="tel" required autocomplete="tel" inputmode="tel"></div>
+    <div><label for="gl">Main goal</label><select id="gl"><option>Fat loss</option><option>Muscle gain</option><option>Transformation package</option><option>Competition preparation</option><option>Strength &amp; conditioning</option><option>Senior citizen plan</option></select></div>
+    <div><label for="md">Preferred mode</label><select id="md"><option>At the gym</option><option>Home training</option><option>Online</option></select></div>
+    <div class="full"><label for="tm">Best time to reach you</label><select id="tm"><option>Morning</option><option>Afternoon</option><option>Evening</option></select></div>
+    <div class="full"><label for="nt">Anything I should know? (injuries, conditions, schedule)</label><textarea id="nt" rows="3"></textarea></div>
+    <div class="full"><button class="btn b-yel" type="submit">Send on WhatsApp</button></div>
+    <div class="done" id="done" role="status"></div>
+  </form>
+</div></section>
+
+<style>
+.foot{background:#0a0d24;color:#aab1d6;border-top:1px solid #262b52;padding:24px max(5vw,16px);font-size:14px}
+.foot .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.wa{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 18px #0004}
+.wa svg{width:30px;height:30px}
+.s-wa svg,.s-ig svg,.s-fb svg{color:#fff}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <g id="i-wa"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8 1 3.9.8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.3.2-1.5l-.6-.3Z"/></g>
+  <g id="i-ig" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="6" y="6" width="20" height="20" rx="6"/><circle cx="16" cy="16" r="4.8"/><circle cx="21.8" cy="10.2" r="1.3" fill="currentColor" stroke="none"/></g>
+  <g id="i-db" fill="currentColor"><rect x="2" y="12" width="4" height="8" rx="1.5"/><rect x="6" y="8" width="5" height="16" rx="2"/><rect x="11" y="14.5" width="10" height="3" rx="1.5"/><rect x="21" y="8" width="5" height="16" rx="2"/><rect x="26" y="12" width="4" height="8" rx="1.5"/></g>
+  <g id="i-mail" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><rect x="4" y="7" width="24" height="18" rx="3"/><path d="M5 9l11 8 11-8"/></g>
+  <g id="i-pin" fill="currentColor"><path d="M16 3a9 9 0 0 0-9 9c0 6.8 9 17 9 17s9-10.2 9-17a9 9 0 0 0-9-9Zm0 12.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Z"/></g>
+  <g id="i-user" fill="currentColor"><circle cx="16" cy="11" r="6"/><path d="M4 29c1-7 6-10 12-10s11 3 12 10Z"/></g>
+  <g id="i-fb"><path fill="currentColor" d="M18 27V17.6h3.2l.5-3.7H18v-2.3c0-1.1.3-1.8 1.8-1.8h1.9V6.5c-.3 0-1.5-.1-2.8-.1-2.8 0-4.6 1.7-4.6 4.8v2.7H11v3.7h3.3V27H18Z"/></g>
+</defs></svg>
+<footer class="foot"><div class="wrap" style="align-items:center"><span>© 2026 Suhail Khan Coaching · Discipline today. Strength tomorrow. Success forever.</span>
+<nav class="fsoc" aria-label="Social links"><a href="https://www.instagram.com/suhail_khan_10" aria-label="Instagram"><svg viewBox="0 0 32 32"><use href="#i-ig"/></svg></a><a href="https://wa.me/918921464247" aria-label="WhatsApp"><svg viewBox="0 0 32 32"><use href="#i-wa"/></svg></a></nav><span>Exercise advice here is general; check with your doctor before starting if you have a medical condition.</span></div></footer>
+<a class="wa" href="https://wa.me/918921464247?text=Hi%20Suhail%2C%20I%27d%20like%20to%20book%20a%20training%20slot" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32" fill="#fff" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8 1 3.9.8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.3.2-1.5l-.6-.3Z"/></svg></a>
+
+<style>
+/* THEME matched to Suhail's posters: black stage, gold lettering, ember/copper glow, silver headline, red sash */
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark;--bg:#0c0a09;--ink:#f4ede3;--soft:#b8a994;--line:#2f2620;--panel:#16110d;--blue:#1a1310;--blueT:#e0a84a;--red:#9e1f1b;--yel:#e0a84a;--grn:#3f9d5a;--ember:#c2662b}
+.nav{background:#0c0a09f2;border-bottom:1px solid #e0a84a40;backdrop-filter:blur(6px)}
+.logo i{background:radial-gradient(circle,#0c0a09 0 18%,var(--yel) 19% 100%)}
+.hero{background:radial-gradient(ellipse 60% 70% at 88% 8%,#7a3412 0%,#2b150b 38%,#0c0a09 78%)}
+.hero h1{background:linear-gradient(180deg,#ffffff 0%,#e6e0d8 45%,#a39a90 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.who{color:var(--yel);opacity:1}
+.stats{background:#120e0b;border-top:1px solid #e0a84a40}
+.stats div{border-right-color:#ffffff14}
+.bar rect[fill="#0f25c4"]{fill:#120e0b}
+.bar rect[fill="#e3262f"]{fill:#1e1916}
+.bar rect[fill="#1d3cf0"]{fill:#2c241f}
+.bar rect[fill="#ffc21a"]{fill:#d4a03c}
+.bar rect[fill="#17a356"]{fill:#a8541f}
+#dust circle{fill:#ff9a3c}
+.slot.round{background:#2a1f18}
+.portrait{background:linear-gradient(160deg,#3a1d0e,#0c0a09)}
+.b-blue{background:var(--ember);color:#fff}
+.pricing{background:radial-gradient(ellipse 70% 90% at 10% 0%,#3b1a0b 0%,#160f0b 50%,#0c0a09 100%);border-block:1px solid var(--line)}
+.plan{border:1px solid var(--line)}
+.seg-c{background:#0c0a09;border:1px solid var(--line)}
+.pg{border:1px solid #ffffff14}
+.book,.foot{background:#0c0a09}
+.book .lead,.contact b,.foot{color:var(--soft)}
+form.bf{background:var(--panel);border-color:var(--line)}
+.bf input,.bf select,.bf textarea{background:#0c0a09;border-color:#3a2e25;color:var(--ink)}
+.foot{border-top-color:var(--line)}
+.fsoc a{background:var(--panel);border-color:var(--line);color:var(--ink)}
+.fsoc a:hover{background:var(--ember)}
+.results,.tools{background:var(--panel)}
+h2{color:var(--ink)}
+</style>
+<style>
+.fee-ed{margin-top:24px;background:var(--panel);border:1px solid var(--yel);border-radius:18px;padding:22px;color:var(--ink)}
+.fe-hint{color:var(--soft);margin:6px 0 0}
+.fe-plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:16px 0}
+.fee-ed fieldset{border:1px solid var(--line);border-radius:14px;padding:14px;margin:0;display:grid;gap:10px}
+.fee-ed legend{padding:0 6px;font-weight:700;color:var(--yel)}
+.fe-f label{display:block;font-size:14px;font-weight:600;margin-bottom:4px}
+.fee-ed input[type=text],.fee-ed input[type=number],.fee-ed textarea{width:100%;font:16px Archivo,sans-serif;padding:10px 12px;border-radius:10px;border:1.5px solid #3a2e25;background:#0c0a09;color:var(--ink)}
+.fe-hot{display:flex;gap:8px;align-items:center;font-size:15px;min-height:44px;cursor:pointer}
+.fe-hot input{width:20px;height:20px;accent-color:var(--yel)}
+.fe-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.fe-act{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.fe-st{margin:12px 0 0;font-size:15px;color:var(--yel);min-height:1.4em}
+@media(max-width:860px){.fe-plans,.fe-row{grid-template-columns:1fr}}
+</style>
+<!-- FEES: edit plan names, monthly fees (₹), what's included, discounts (%) and the note here, or open the page with #edit-fees on claude.ai -->
+<script type="application/json" id="fees">
+{"plans":[
+ {"n":"Online training","p":2500,"f":["Tailored workout & diet plan","Nutrition guidance","Ongoing support","Progress tracking"]},
+ {"n":"1-on-1 personal training","p":6000,"hot":1,"f":["Personalized attention","Tailored workout & diet plan","Nutrition guidance","Progress tracking"]},
+ {"n":"Home training","p":7500,"f":["Training at your home","Tailored workout & diet plan","Senior citizen plan available","Progress tracking"]}],
+"discount":{"3":10,"6":18},
+"note":"Sample prices in ₹."}
+</script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* barbell */
+const NS='http://www.w3.org/2000/svg';
+const plates=[{c:'#e3262f',h:250,w:34},{c:'#1d3cf0',h:250,w:30},{c:'#ffc21a',h:226,w:26},{c:'#17a356',h:200,w:22}];
+const cy=205;
+let g=`<rect x="70" y="${cy-7}" width="1060" height="14" rx="7" fill="url(#steel)"/>`;
+g+=`<rect x="70" y="${cy-7}" width="1060" height="5" rx="2.5" fill="#fff" opacity=".35"/>`;
+for(let k=0;k<26;k++){g+=`<rect x="${470+k*10}" y="${cy-7}" width="5" height="14" fill="#000" opacity=".12"/>`}
+const side=(x0,dir)=>{let s='',x=x0;
+  s+=`<rect x="${dir>0?x:x-26}" y="${cy-22}" width="26" height="44" rx="5" fill="url(#steel)"/>`;x+=dir*28;
+  plates.forEach(p=>{const px=dir>0?x:x-p.w;
+    s+=`<rect x="${px}" y="${cy-p.h/2}" width="${p.w}" height="${p.h}" rx="7" fill="${p.c}"/>`;
+    s+=`<rect x="${px}" y="${cy-p.h/2}" width="${p.w}" height="${p.h}" rx="7" fill="url(#shine)"/>`;
+    s+=`<rect x="${dir>0?px+p.w-5:px}" y="${cy-p.h/2+6}" width="5" height="${p.h-12}" rx="2" fill="#000" opacity=".22"/>`;
+    x+=dir*(p.w+3)});
+  const cx=dir>0?x:x-20;s+=`<rect x="${cx}" y="${cy-26}" width="20" height="52" rx="4" fill="#d6dbf5"/><rect x="${cx}" y="${cy-26}" width="20" height="10" rx="4" fill="#fff" opacity=".5"/>`;
+  return s};
+g+=side(812,1)+side(388,-1);
+g+=`<text x="600" y="${cy-58}" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="30" fill="#fff" opacity=".9">Men's physique champion</text>`;
+g+=`<text x="600" y="${cy-32}" text-anchor="middle" font-family="Archivo,sans-serif" font-size="17" fill="#fff" opacity=".7">Mr Kerala 2026 · Mr Trivandrum 2026</text>`;
+$('#loaded').innerHTML=g;
+let seed=7,rnd=()=>(seed=seed*16807%2147483647)/2147483647,d='';
+for(let i=0;i<70;i++){d+=`<circle cx="${(rnd()*1200).toFixed(0)}" cy="${(120+rnd()*215).toFixed(0)}" r="${(0.8+rnd()*2.6).toFixed(1)}" fill="#fff" opacity="${(0.08+rnd()*0.25).toFixed(2)}"/>`}
+$('#dust').innerHTML=d;
+
+/* results */
+const R=[
+ {n:'Anoop K.',m:'34 · 16 weeks · gym 1-on-1',a:92,b:80,x:'waist −10 cm'},
+ {n:'Lakshmi R.',m:'58 · 24 weeks · home training',a:74,b:66,x:'fasting sugar improved'},
+ {n:'Faisal M.',m:'41 · 20 weeks · online',a:101,b:88,x:'deadlift 60 → 120 kg'},
+ {n:'Divya S.',m:'29 · 12 weeks · postnatal',a:71,b:63,x:'back to pre-pregnancy jeans'}];
+const lo=55,hi=105,pc=v=>((v-lo)/(hi-lo)*100).toFixed(1);
+$('#runs').innerHTML=R.map(r=>`<div class="run"><div><b>${esc(r.n)}</b><small>${esc(r.m)}</small></div>
+ <div class="track" aria-label="${r.a} kg to ${r.b} kg"><div class="ax"></div><div class="seg" style="left:${pc(r.b)}%;width:${(pc(r.a)-pc(r.b)).toFixed(1)}%"></div>
+ <div class="dot" style="left:${pc(r.b)}%;background:var(--grn)"></div><div class="dot" style="left:${pc(r.a)}%;background:var(--red)"></div>
+ <span class="lb" style="left:${pc(r.b)}%">${r.b} kg</span><span class="lb" style="left:${pc(r.a)}%">${r.a} kg</span></div>
+ <div class="delta">−${r.a-r.b} kg<small>${esc(r.x)}</small></div></div>`).join('');
+
+/* pricing */
+let FEES;try{FEES=JSON.parse($('#fees').textContent)}catch(e){FEES={plans:[],discount:{'3':0,'6':0},note:''}}
+const ORIG=JSON.stringify(FEES);
+const P=FEES.plans.map(p=>({n:String(p.n||''),p:+p.p||0,hot:p.hot?1:0,f:Array.isArray(p.f)?p.f.map(String):[]}));
+const off={1:0,3:(+FEES.discount?.['3']||0)/100,6:(+FEES.discount?.['6']||0)/100},inr=v=>'₹'+Math.round(v).toLocaleString('en-IN');
+const drawP=m=>{$('#plans').innerHTML=P.map(p=>{const v=p.p*(1-off[m]);return `<div class="plan${p.hot?' hot':''}">
+ <h3>${esc(p.n)}</h3><div class="amt">${inr(v)}<small> / month</small></div>
+ <div class="was">${m>1?`Save ${Math.round(off[m]*100)}%: ${inr(v*m)} for ${m} months`:(p.hot?'Most popular':'')}</div>
+ <ul>${p.f.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><a class="btn ${p.hot?'b-yel':'b-blue'}" href="#book">Book this plan</a></div>`}).join('')};
+document.querySelectorAll('.seg-c button').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.seg-c button').forEach(x=>x.setAttribute('aria-pressed',x===b));drawP(+b.dataset.m)}));
+drawP(1);
+$('#fee-note').textContent=FEES.note||'';
+const curM=()=>+(document.querySelector('.seg-c button[aria-pressed=true]')?.dataset.m||1);
+
+/* BMI (Asian cut-offs) */
+const bmi=()=>{const h=+$('#h').value/100,w=+$('#w').value;
+ if(!(h>1.2&&h<2.3&&w>25&&w<260)){$('#bv').textContent='–';$('#bc').textContent='Enter height and weight';$('#bc').style.background='var(--line)';return}
+ const v=w/(h*h);let c,col;
+ if(v<18.5){c='Underweight';col='#7d90ff'}else if(v<23){c='Healthy range';col='var(--grn)'}else if(v<25){c='Overweight';col='var(--yel)'}else{c='Obese range';col='var(--red)'}
+ $('#bv').textContent=v.toFixed(1);$('#bc').textContent=c;$('#bc').style.background=col;$('#bc').style.color=col==='var(--yel)'?'#0a0d24':'#fff';
+ const pos=Math.max(0,Math.min(100,(v-14)/(35-14)*100));$('#mk').style.left=`calc(${pos}% - 2px)`};
+['#h','#w'].forEach(s=>$(s).addEventListener('input',bmi));bmi();
+
+/* booking → WhatsApp */
+$('#bf').addEventListener('submit',e=>{e.preventDefault();
+ const nm=$('#nm').value.trim(),ph=$('#ph').value.trim(),out=$('#done');out.style.display='block';
+ if(!nm||ph.replace(/\D/g,'').length<10){out.textContent='Please add your name and a 10-digit WhatsApp number.';return}
+ const msg=`Hi Suhail, I'm ${nm} (${ph}). Goal: ${$('#gl').value}. Mode: ${$('#md').value}. Best time: ${$('#tm').value}.${$('#nt').value.trim()?' Notes: '+$('#nt').value.trim():''}`;
+ out.innerHTML=`Your message is ready. <a href="https://wa.me/918921464247?text=${encodeURIComponent(msg)}">Open WhatsApp to send it</a>.`});
+
+/* gallery tiles */
+const T=[
+ {c:'a',k:'gym-floor',t:'Gym floor',h:'Wide shot of the training area',bg:'radial-gradient(ellipse at 80% 10%,#7a3412,#1a0f09 70%)'},
+ {c:'b',k:'one-on-one',t:'1-on-1 coaching',h:'You spotting or cueing a client',bg:'#9e1f1b'},
+ {c:'c',k:'platform',t:'On stage',h:'Competition or posing shot',bg:'#1e1916'},
+ {c:'d',k:'group',t:'Training session',h:'Clients mid-workout',bg:'#e0a84a;color:#0c0a09'},
+ {c:'e',k:'home-kit',t:'Home training',h:'Bands, dumbbells and mat',bg:'#a8541f'},
+ {c:'f',k:'before-after',t:'Client before & after',h:'Only with written consent',bg:'#2c241f'}];
+$('#gal').innerHTML=T.map(x=>`<label class="slot ${x.c}" style="background:${x.bg}" data-key="${x.k}" data-src="images/${x.k}.jpg"><input type="file" accept="image/*" aria-label="Add ${x.t} photo"><img alt="${x.t}"><span class="tile-ph"><span class="add">+ Add photo</span><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#i-db"/></svg><b>${x.t}</b><small>${x.h} · images/${x.k}.jpg</small></span></label>`).join('');
+
+/* photo slots: click to preview, remembered in this browser; loads images/<name>.jpg when hosted */
+document.querySelectorAll('.slot').forEach(sl=>{
+ const im=sl.querySelector('img'),k='slot-'+sl.dataset.key;
+ im.addEventListener('load',()=>sl.classList.add('has'));
+ im.addEventListener('error',()=>{sl.classList.remove('has')});
+ let saved=null;try{saved=localStorage.getItem(k)}catch(e){}
+ if(saved)im.src=saved;else if(sl.dataset.src&&location.protocol!=='about:')im.src=sl.dataset.src;
+ sl.querySelector('input').addEventListener('change',e=>{const f=e.target.files&&e.target.files[0];if(!f)return;
+  const r=new FileReader();r.onload=()=>{const i=new Image();i.onload=()=>{
+   const s=Math.min(1,1400/Math.max(i.width,i.height)),c=document.createElement('canvas');
+   c.width=Math.round(i.width*s);c.height=Math.round(i.height*s);c.getContext('2d').drawImage(i,0,0,c.width,c.height);
+   const u=c.toDataURL('image/jpeg',.82);im.src=u;try{localStorage.setItem(k,u)}catch(err){}};i.src=r.result};
+  r.readAsDataURL(f)});
+});
+
+/* fees editor: open the page with #edit-fees */
+const feeEd=$('#feeEd');
+const artP=(window.claude&&window.claude.use)?Promise.resolve(window.claude.use('artifact')).catch(()=>null):Promise.resolve(null);
+const pct=v=>Math.min(90,Math.max(0,Math.round(+v||0)));
+const fld=(id,lab,val,extra='')=>`<div class="fe-f"><label for="${id}">${lab}</label><input id="${id}" value="${esc(val)}" ${extra||'type="text"'}></div>`;
+const collect=()=>{const hr=document.querySelector('input[name=fe-hot]:checked'),hot=hr?+hr.value:-1;
+ return {plans:P.map((p,i)=>{const o={n:$('#fe-n'+i).value.trim()||p.n,p:Math.max(0,Math.round(+$('#fe-p'+i).value||0)),f:$('#fe-f'+i).value.split('\n').map(s=>s.trim()).filter(Boolean)};if(i===hot)o.hot=1;return o}),
+  discount:{'3':pct($('#fe-d3').value),'6':pct($('#fe-d6').value)},note:$('#fe-note').value.trim()}};
+const apply=d=>{P.splice(0,P.length,...d.plans.map(p=>({n:p.n,p:p.p,hot:p.hot?1:0,f:p.f})));off[3]=(+d.discount['3']||0)/100;off[6]=(+d.discount['6']||0)/100;$('#fee-note').textContent=d.note||'';drawP(curM())};
+const openEd=()=>{if(!feeEd.hidden)return;feeEd.hidden=false;
+ feeEd.innerHTML=`<h3>Edit fees</h3><p class="fe-hint">Change plan names, monthly fees and what's included. The cards above update as you type; saving updates the live page for every visitor.</p>
+ <div class="fe-plans">${P.map((p,i)=>`<fieldset><legend>Plan ${i+1}</legend>${fld('fe-n'+i,'Plan name',p.n)}${fld('fe-p'+i,'Monthly fee (₹)',p.p,'type="number" min="0" step="100" inputmode="numeric"')}<div class="fe-f"><label for="fe-f${i}">What's included (one per line)</label><textarea id="fe-f${i}" rows="4">${esc(p.f.join('\n'))}</textarea></div><label class="fe-hot"><input type="radio" name="fe-hot" value="${i}"${p.hot?' checked':''}> Mark as most popular</label></fieldset>`).join('')}</div>
+ <div class="fe-row">${fld('fe-d3','3-month discount (%)',Math.round(off[3]*100),'type="number" min="0" max="90" step="1" inputmode="numeric"')}${fld('fe-d6','6-month discount (%)',Math.round(off[6]*100),'type="number" min="0" max="90" step="1" inputmode="numeric"')}${fld('fe-note','Note under prices',$('#fee-note').textContent)}</div>
+ <div class="fe-act"><button type="button" class="btn b-yel" id="fe-save">Save &amp; update site</button><button type="button" class="btn b-ghost" id="fe-copy">Copy fees JSON</button><button type="button" class="btn b-ghost" id="fe-cancel">Discard &amp; close</button></div>
+ <p class="fe-st" id="fe-st" role="status"></p>`;
+ const st=t=>{$('#fe-st').textContent=t};
+ feeEd.addEventListener('input',()=>apply(collect()));
+ $('#fe-cancel').addEventListener('click',()=>{apply(JSON.parse(ORIG));feeEd.hidden=true;feeEd.innerHTML='';location.hash='pricing'});
+ $('#fe-copy').addEventListener('click',()=>{const t=JSON.stringify(collect(),null,1);
+  try{navigator.clipboard.writeText(t).then(()=>st('Fees JSON copied. Paste it into the fees block in index.html on your own hosting.'),()=>st('Copy was blocked by the browser.'))}catch(e){st('Copy was blocked by the browser.')}});
+ $('#fe-save').addEventListener('click',async()=>{const art=await artP;
+  if(!art){st('Saving works when the page owner opens it on claude.ai. On your own hosting, use Copy fees JSON and paste it into the fees block in index.html.');return}
+  st('Saving…');
+  try{const src=await (await fetch('index.html',{cache:'no-store'})).text();
+   const re=/(<script type="application\/json" id="fees">)[\s\S]*?(<\/script>)/;
+   if(!/^<!DOCTYPE html>/i.test(src.trim())||!re.test(src))throw new Error('could not read the page source');
+   const json=JSON.stringify(collect(),null,1).replace(/</g,'\\u003c');
+   await art.publish(src.replace(re,(m,a,b)=>a+'\n'+json+'\n'+b));
+   st('Saved. The page is reloading with the new fees.');
+  }catch(e){const c=String((e&&(e.code||e.name))||'')+' '+String((e&&e.message)||e);
+   st(/not_writer|not_granted/.test(c)?'Only the page owner or editors can change fees.':/conflict/.test(c)?'The page was just updated elsewhere and will reload. Try again after it does.':'Could not save: '+((e&&e.message)||e))}});
+ $('#pricing').scrollIntoView({block:'start'});
+};
+artP.then(a=>{if(a){const b=$('#feeBtn');b.style.display='inline-flex';b.addEventListener('click',openEd)}});
+const chkEd=()=>{if(location.hash==='#edit-fees')openEd()};
+addEventListener('hashchange',chkEd);chkEd();
+}
+</script>
+</body>
+</html>
