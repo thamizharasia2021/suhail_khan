@@ -46,7 +46,7 @@ a{color:inherit}
 </style>
 <nav class="nav"><div class="wrap">
   <a class="logo" href="#top"><i></i>Suhail Khan</a>
-  <div class="links"><a href="#about">About</a><a href="#results">Results</a><a href="#gallery">Gym</a><a href="#programs">Programmes</a><a href="#pricing">Pricing</a><a href="#tools">BMI check</a><a href="#faq">FAQ</a></div>
+  <div class="links"><a href="#about">About</a><a href="#results">Results</a><a href="#gallery">Gym</a><a href="#programs">Programmes</a><a href="#tools">BMI check</a><a href="#faq">FAQ</a></div>
   <a class="btn b-yel" href="#book">Book now</a>
 </div></nav>
 
@@ -298,30 +298,7 @@ a{color:inherit}
   </div>
 </div></section>
 
-<style>
-.pricing{background:var(--blue);color:#fff}
-.ph{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
-.seg-c{display:inline-flex;background:#0f25c4;border-radius:999px;padding:4px;gap:2px;flex-wrap:wrap}
-.seg-c button{min-height:44px;padding:0 16px;border:0;border-radius:999px;background:transparent;color:#fff;font:600 15px Archivo,sans-serif;cursor:pointer}
-.seg-c button[aria-pressed=true]{background:var(--yel);color:#0a0d24}
-.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
-.plan{background:var(--bg);color:var(--ink);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:10px}
-.plan.hot{outline:4px solid var(--yel)}
-.plan .amt{font:clamp(36px,4vw,48px)/1 Anton,sans-serif;white-space:nowrap}
-.plan .amt small{font:500 15px Archivo,sans-serif;color:var(--soft)}
-.plan .was{font-size:14px;color:var(--grn);font-weight:600;min-height:1.4em}
-.plan ul{padding-left:18px;margin:4px 0 12px;flex:1}
-.plan .btn{align-self:stretch}
-@media(max-width:860px){.plans{grid-template-columns:1fr}}
-</style>
-<section class="band pricing" id="pricing"><div class="wrap">
-  <div class="ph"><div><h2>Simple pricing, no lock-in tricks</h2><p style="margin:10px 0 0;opacity:.9">Prices per month. Longer plans cost less.</p></div>
-    <div class="seg-c" role="group" aria-label="Billing period"><button data-m="1" aria-pressed="true">Monthly</button><button data-m="3" aria-pressed="false">3 months</button><button data-m="6" aria-pressed="false">6 months</button></div></div>
-  <div class="plans" id="plans"></div>
-  <p class="sample" style="color:#fff;opacity:.8" id="fee-note"></p>
-  <button type="button" class="btn b-ghost" id="feeBtn" style="display:none;min-height:44px;font-size:14px;margin-top:6px">Edit fees</button>
-  <div class="fee-ed" id="feeEd" hidden></div>
-</div></section>
+
 
 <style>
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:28px;counter-reset:s}
@@ -518,9 +495,6 @@ form.bf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;back
 .slot.round{background:#2a1f18}
 .portrait{background:linear-gradient(160deg,#3a1d0e,#0c0a09)}
 .b-blue{background:var(--ember);color:#fff}
-.pricing{background:radial-gradient(ellipse 70% 90% at 10% 0%,#3b1a0b 0%,#160f0b 50%,#0c0a09 100%);border-block:1px solid var(--line)}
-.plan{border:1px solid var(--line)}
-.seg-c{background:#0c0a09;border:1px solid var(--line)}
 .pg{border:1px solid #ffffff14}
 .book,.foot{background:#0c0a09}
 .book .lead,.contact b,.foot{color:var(--soft)}
@@ -532,30 +506,7 @@ form.bf{background:var(--panel);border-color:var(--line)}
 .results,.tools{background:var(--panel)}
 h2{color:var(--ink)}
 </style>
-<style>
-.fee-ed{margin-top:24px;background:var(--panel);border:1px solid var(--yel);border-radius:18px;padding:22px;color:var(--ink)}
-.fe-hint{color:var(--soft);margin:6px 0 0}
-.fe-plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:16px 0}
-.fee-ed fieldset{border:1px solid var(--line);border-radius:14px;padding:14px;margin:0;display:grid;gap:10px}
-.fee-ed legend{padding:0 6px;font-weight:700;color:var(--yel)}
-.fe-f label{display:block;font-size:14px;font-weight:600;margin-bottom:4px}
-.fee-ed input[type=text],.fee-ed input[type=number],.fee-ed textarea{width:100%;font:16px Archivo,sans-serif;padding:10px 12px;border-radius:10px;border:1.5px solid #3a2e25;background:#0c0a09;color:var(--ink)}
-.fe-hot{display:flex;gap:8px;align-items:center;font-size:15px;min-height:44px;cursor:pointer}
-.fe-hot input{width:20px;height:20px;accent-color:var(--yel)}
-.fe-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.fe-act{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
-.fe-st{margin:12px 0 0;font-size:15px;color:var(--yel);min-height:1.4em}
-@media(max-width:860px){.fe-plans,.fe-row{grid-template-columns:1fr}}
-</style>
-<!-- FEES: edit plan names, monthly fees (₹), what's included, discounts (%) and the note here, or open the page with #edit-fees on claude.ai -->
-<script type="application/json" id="fees">
-{"plans":[
- {"n":"Online training","p":2500,"f":["Tailored workout & diet plan","Nutrition guidance","Ongoing support","Progress tracking"]},
- {"n":"1-on-1 personal training","p":6000,"hot":1,"f":["Personalized attention","Tailored workout & diet plan","Nutrition guidance","Progress tracking"]},
- {"n":"Home training","p":7500,"f":["Training at your home","Tailored workout & diet plan","Senior citizen plan available","Progress tracking"]}],
-"discount":{"3":10,"6":18},
-"note":"All prices in ₹."}
-</script>
+
 <script>
 {
 const $=s=>document.querySelector(s);
@@ -597,21 +548,6 @@ if($('#runs'))$('#runs').innerHTML=R.map(r=>`<div class="run"><div><b>${esc(r.n)
  <div class="dot" style="left:${pc(r.b)}%;background:var(--grn)"></div><div class="dot" style="left:${pc(r.a)}%;background:var(--red)"></div>
  <span class="lb" style="left:${pc(r.b)}%">${r.b} kg</span><span class="lb" style="left:${pc(r.a)}%">${r.a} kg</span></div>
  <div class="delta">−${r.a-r.b} kg<small>${esc(r.x)}</small></div></div>`).join('');
-
-/* pricing */
-let FEES;try{FEES=JSON.parse($('#fees').textContent)}catch(e){FEES={plans:[],discount:{'3':0,'6':0},note:''}}
-const ORIG=JSON.stringify(FEES);
-const P=FEES.plans.map(p=>({n:String(p.n||''),p:+p.p||0,hot:p.hot?1:0,f:Array.isArray(p.f)?p.f.map(String):[]}));
-const off={1:0,3:(+FEES.discount?.['3']||0)/100,6:(+FEES.discount?.['6']||0)/100},inr=v=>'₹'+Math.round(v).toLocaleString('en-IN');
-const drawP=m=>{$('#plans').innerHTML=P.map(p=>{const v=p.p*(1-off[m]);return `<div class="plan${p.hot?' hot':''}">
- <h3>${esc(p.n)}</h3><div class="amt">${inr(v)}<small> / month</small></div>
- <div class="was">${m>1?`Save ${Math.round(off[m]*100)}%: ${inr(v*m)} for ${m} months`:(p.hot?'Most popular':'')}</div>
- <ul>${p.f.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><a class="btn ${p.hot?'b-yel':'b-blue'}" href="#book">Book this plan</a></div>`}).join('')};
-document.querySelectorAll('.seg-c button').forEach(b=>b.addEventListener('click',()=>{
- document.querySelectorAll('.seg-c button').forEach(x=>x.setAttribute('aria-pressed',x===b));drawP(+b.dataset.m)}));
-drawP(1);
-$('#fee-note').textContent=FEES.note||'';
-const curM=()=>+(document.querySelector('.seg-c button[aria-pressed=true]')?.dataset.m||1);
 
 /* BMI (Asian cut-offs) */
 const bmi=()=>{const h=+$('#h').value/100,w=+$('#w').value;
@@ -721,42 +657,7 @@ document.querySelectorAll('.slot').forEach(sl=>{
   r.readAsDataURL(f)});
 });
 
-/* fees editor: open the page with #edit-fees */
-const feeEd=$('#feeEd');
-const artP=(window.claude&&window.claude.use)?Promise.resolve(window.claude.use('artifact')).catch(()=>null):Promise.resolve(null);
-const pct=v=>Math.min(90,Math.max(0,Math.round(+v||0)));
-const fld=(id,lab,val,extra='')=>`<div class="fe-f"><label for="${id}">${lab}</label><input id="${id}" value="${esc(val)}" ${extra||'type="text"'}></div>`;
-const collect=()=>{const hr=document.querySelector('input[name=fe-hot]:checked'),hot=hr?+hr.value:-1;
- return {plans:P.map((p,i)=>{const o={n:$('#fe-n'+i).value.trim()||p.n,p:Math.max(0,Math.round(+$('#fe-p'+i).value||0)),f:$('#fe-f'+i).value.split('\n').map(s=>s.trim()).filter(Boolean)};if(i===hot)o.hot=1;return o}),
-  discount:{'3':pct($('#fe-d3').value),'6':pct($('#fe-d6').value)},note:$('#fe-note').value.trim()}};
-const apply=d=>{P.splice(0,P.length,...d.plans.map(p=>({n:p.n,p:p.p,hot:p.hot?1:0,f:p.f})));off[3]=(+d.discount['3']||0)/100;off[6]=(+d.discount['6']||0)/100;$('#fee-note').textContent=d.note||'';drawP(curM())};
-const openEd=()=>{if(!feeEd.hidden)return;feeEd.hidden=false;
- feeEd.innerHTML=`<h3>Edit fees</h3><p class="fe-hint">Change plan names, monthly fees and what's included. The cards above update as you type; saving updates the live page for every visitor.</p>
- <div class="fe-plans">${P.map((p,i)=>`<fieldset><legend>Plan ${i+1}</legend>${fld('fe-n'+i,'Plan name',p.n)}${fld('fe-p'+i,'Monthly fee (₹)',p.p,'type="number" min="0" step="100" inputmode="numeric"')}<div class="fe-f"><label for="fe-f${i}">What's included (one per line)</label><textarea id="fe-f${i}" rows="4">${esc(p.f.join('\n'))}</textarea></div><label class="fe-hot"><input type="radio" name="fe-hot" value="${i}"${p.hot?' checked':''}> Mark as most popular</label></fieldset>`).join('')}</div>
- <div class="fe-row">${fld('fe-d3','3-month discount (%)',Math.round(off[3]*100),'type="number" min="0" max="90" step="1" inputmode="numeric"')}${fld('fe-d6','6-month discount (%)',Math.round(off[6]*100),'type="number" min="0" max="90" step="1" inputmode="numeric"')}${fld('fe-note','Note under prices',$('#fee-note').textContent)}</div>
- <div class="fe-act"><button type="button" class="btn b-yel" id="fe-save">Save &amp; update site</button><button type="button" class="btn b-ghost" id="fe-copy">Copy fees JSON</button><button type="button" class="btn b-ghost" id="fe-cancel">Discard &amp; close</button></div>
- <p class="fe-st" id="fe-st" role="status"></p>`;
- const st=t=>{$('#fe-st').textContent=t};
- feeEd.addEventListener('input',()=>apply(collect()));
- $('#fe-cancel').addEventListener('click',()=>{apply(JSON.parse(ORIG));feeEd.hidden=true;feeEd.innerHTML='';location.hash='pricing'});
- $('#fe-copy').addEventListener('click',()=>{const t=JSON.stringify(collect(),null,1);
-  try{navigator.clipboard.writeText(t).then(()=>st('Fees JSON copied. Paste it into the fees block in index.html on your own hosting.'),()=>st('Copy was blocked by the browser.'))}catch(e){st('Copy was blocked by the browser.')}});
- $('#fe-save').addEventListener('click',async()=>{const art=await artP;
-  if(!art){st('Saving works when the page owner opens it on claude.ai. On your own hosting, use Copy fees JSON and paste it into the fees block in index.html.');return}
-  st('Saving…');
-  try{const src=await (await fetch('index.html',{cache:'no-store'})).text();
-   const re=/(<script type="application\/json" id="fees">)[\s\S]*?(<\/script>)/;
-   if(!/^<!DOCTYPE html>/i.test(src.trim())||!re.test(src))throw new Error('could not read the page source');
-   const json=JSON.stringify(collect(),null,1).replace(/</g,'\\u003c');
-   await art.publish(src.replace(re,(m,a,b)=>a+'\n'+json+'\n'+b));
-   st('Saved. The page is reloading with the new fees.');
-  }catch(e){const c=String((e&&(e.code||e.name))||'')+' '+String((e&&e.message)||e);
-   st(/not_writer|not_granted/.test(c)?'Only the page owner or editors can change fees.':/conflict/.test(c)?'The page was just updated elsewhere and will reload. Try again after it does.':'Could not save: '+((e&&e.message)||e))}});
- $('#pricing').scrollIntoView({block:'start'});
-};
-artP.then(a=>{if(a){const b=$('#feeBtn');b.style.display='inline-flex';b.addEventListener('click',openEd)}});
-const chkEd=()=>{if(location.hash==='#edit-fees')openEd()};
-addEventListener('hashchange',chkEd);chkEd();
+
 }
 </script>
 </body>
